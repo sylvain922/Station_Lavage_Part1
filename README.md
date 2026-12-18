@@ -1,4 +1,4 @@
-# Projet Station de lavage — 1ère partie
+# Projet Station de lavage - 1ère partie
 
 **Auteurs :** Sylvain COUTURIER, Noa BILONG, Pierre-Alix BOMET, Gauthier DETROUSSEL, Aymane AHAFID
 
