@@ -6,6 +6,7 @@
  *                Noa BILONG
  *                Pierre-Alix BOMET
  *                Gauthier DETROUSSEL
+ *                Aymane AHAFID
  *  Partie      : 1ère partie
  *  Description : Client de l'établissement (numéro, nom, téléphone et,
  *                éventuellement, adresse électronique).
