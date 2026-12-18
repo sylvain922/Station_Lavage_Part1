@@ -6,6 +6,7 @@
  *                Noa BILONG
  *                Pierre-Alix BOMET
  *                Gauthier DETROUSSEL
+ *                Aymane AHAFID
  *  Partie      : 1ère partie
  *  Description : Station de lavage : nom, clients (tableau à 1 dimension
  *                trié par ordre lexicographique) et planning des rendez-vous
