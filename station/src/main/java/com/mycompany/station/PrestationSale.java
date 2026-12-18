@@ -6,6 +6,7 @@
  *                Noa BILONG
  *                Pierre-Alix BOMET
  *                Gauthier DETROUSSEL
+ *                Aymane AHAFID
  *  Partie      : 1ère partie
  *  Description : Prestation pour véhicule sale : prélavage + lavage +
  *                séchage, nettoyage de l'intérieur toujours inclus.
