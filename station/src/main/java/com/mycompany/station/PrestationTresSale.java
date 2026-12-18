@@ -6,6 +6,7 @@
  *                Noa BILONG
  *                Pierre-Alix BOMET
  *                Gauthier DETROUSSEL
+ *                Aymane AHAFID
  *  Partie      : 1ère partie
  *  Description : Prestation pour véhicule très sale : mêmes phases que pour
  *                un véhicule sale, mais le prélavage et le lavage subissent
