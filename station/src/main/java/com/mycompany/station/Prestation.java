@@ -6,6 +6,7 @@
  *                Noa BILONG
  *                Pierre-Alix BOMET
  *                Gauthier DETROUSSEL
+ *                Aymane AHAFID
  *  Partie      : 1ère partie
  *  Description : Classe mère (abstraite) de toutes les prestations.
  *                Toute prestation connaît la catégorie du véhicule
