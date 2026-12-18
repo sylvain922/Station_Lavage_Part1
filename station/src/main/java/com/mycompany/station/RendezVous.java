@@ -6,6 +6,7 @@
  *                Noa BILONG
  *                Pierre-Alix BOMET
  *                Gauthier DETROUSSEL
+ *                Aymane AHAFID
  *  Partie      : 1ère partie
  *  Description : Rendez-vous d'un client : client concerné, prestation
  *                choisie, prix de la prestation et créneau (date et heure).
